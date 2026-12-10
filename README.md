@@ -25,6 +25,7 @@ The analysis asks, for apixaban, dabigatran, edoxaban and rivaroxaban, how often
 | `calculator/template.html`, `build_calculator.py`, `index.html` | Single-file web calculator (`index.html` is built from the template) | web calculator |
 | `calculator/test_reference_values.py` | 35 pytest checks against hand-calculated values and every label threshold, in both implementations | Table S6 |
 | `calculator/cross_validate.py` | Python vs JavaScript in 50,507 virtual patients, including cases exactly on every threshold | Table S6 |
+| `bjcp_v2_analysis.py` | CKD-stage reweighting, dose transitions and cohort-level MAE | Tables S7–S9 |
 | `results/` | All outputs used in the manuscript (CSV and logs) | — |
 | `figures/` | Fig. 1 and Fig. 2 (PNG and vector PDF) | — |
 
@@ -41,12 +42,13 @@ python mc_boriani.py          # Monte Carlo: Tables 2, 4, S4
 python contsim.py             # cohort comparisons: Table 3, S5, Fig. 2 data
 python contsim_extra.py       # numbers quoted in the Results
 python figure_validation.py   # Fig. 2
+python bjcp_v2_analysis.py    # supplementary analyses (Tables S7–S9)
 python -m pytest calculator/test_reference_values.py
 python calculator/cross_validate.py
 python calculator/build_calculator.py
 ```
 
-Random seeds are fixed, so the outputs in `results/` are reproduced exactly.
+Random seeds are fixed. See [additional analysis notes](BJCP_V2_ANALYSIS.md) for the new central-input sensitivity analysis, its generated CSVs, and its limitations. The existing DOI refers to the archived v1.0.2 release, not this development branch.
 
 ## Web calculator
 
