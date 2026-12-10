@@ -1,0 +1,609 @@
+label,drug,estimator,scenario,CG_class,alternative_class,percent
+EU,rivaroxaban,CKD-EPI 2021,baseline,0.0,0.0,0.00019999999999999998
+EU,rivaroxaban,CKD-EPI 2021,baseline,0.0,1.0,0.0021
+EU,rivaroxaban,CKD-EPI 2021,baseline,0.0,2.0,0.0
+EU,rivaroxaban,CKD-EPI 2021,baseline,1.0,0.0,0.0
+EU,rivaroxaban,CKD-EPI 2021,baseline,1.0,1.0,8.583499999999999
+EU,rivaroxaban,CKD-EPI 2021,baseline,1.0,2.0,6.9884
+EU,rivaroxaban,CKD-EPI 2021,baseline,2.0,0.0,0.0
+EU,rivaroxaban,CKD-EPI 2021,baseline,2.0,1.0,4.3934
+EU,rivaroxaban,CKD-EPI 2021,baseline,2.0,2.0,80.03240000000001
+EU,rivaroxaban,CKD-EPI 2021,stage-reweighted,0.0,0.0,0.0009527391249843299
+EU,rivaroxaban,CKD-EPI 2021,stage-reweighted,0.0,1.0,0.008893123462438588
+EU,rivaroxaban,CKD-EPI 2021,stage-reweighted,0.0,2.0,0.0
+EU,rivaroxaban,CKD-EPI 2021,stage-reweighted,1.0,0.0,0.0
+EU,rivaroxaban,CKD-EPI 2021,stage-reweighted,1.0,1.0,11.832976524592254
+EU,rivaroxaban,CKD-EPI 2021,stage-reweighted,1.0,2.0,6.344977515527517
+EU,rivaroxaban,CKD-EPI 2021,stage-reweighted,2.0,0.0,0.0
+EU,rivaroxaban,CKD-EPI 2021,stage-reweighted,2.0,1.0,4.464242560550743
+EU,rivaroxaban,CKD-EPI 2021,stage-reweighted,2.0,2.0,77.34795753674206
+EU,rivaroxaban,EKFC,baseline,0.0,0.0,0.00019999999999999998
+EU,rivaroxaban,EKFC,baseline,0.0,1.0,0.0021
+EU,rivaroxaban,EKFC,baseline,0.0,2.0,0.0
+EU,rivaroxaban,EKFC,baseline,1.0,0.0,0.0007999999999999999
+EU,rivaroxaban,EKFC,baseline,1.0,1.0,12.0981
+EU,rivaroxaban,EKFC,baseline,1.0,2.0,3.473
+EU,rivaroxaban,EKFC,baseline,2.0,0.0,0.0
+EU,rivaroxaban,EKFC,baseline,2.0,1.0,10.4038
+EU,rivaroxaban,EKFC,baseline,2.0,2.0,74.022
+EU,rivaroxaban,EKFC,stage-reweighted,0.0,0.0,0.0009527391249843299
+EU,rivaroxaban,EKFC,stage-reweighted,0.0,1.0,0.008893123462438588
+EU,rivaroxaban,EKFC,stage-reweighted,0.0,2.0,0.0
+EU,rivaroxaban,EKFC,stage-reweighted,1.0,0.0,0.0038109564999373197
+EU,rivaroxaban,EKFC,stage-reweighted,1.0,1.0,14.881615651073481
+EU,rivaroxaban,EKFC,stage-reweighted,1.0,2.0,3.292527432546355
+EU,rivaroxaban,EKFC,stage-reweighted,2.0,0.0,0.0
+EU,rivaroxaban,EKFC,stage-reweighted,2.0,1.0,9.683121202739395
+EU,rivaroxaban,EKFC,stage-reweighted,2.0,2.0,72.1290788945534
+EU,rivaroxaban,CKD-EPI 2021 NI,baseline,0.0,0.0,0.00019999999999999998
+EU,rivaroxaban,CKD-EPI 2021 NI,baseline,0.0,1.0,0.0021
+EU,rivaroxaban,CKD-EPI 2021 NI,baseline,0.0,2.0,0.0
+EU,rivaroxaban,CKD-EPI 2021 NI,baseline,1.0,0.0,0.0
+EU,rivaroxaban,CKD-EPI 2021 NI,baseline,1.0,1.0,7.980099999999999
+EU,rivaroxaban,CKD-EPI 2021 NI,baseline,1.0,2.0,7.5918
+EU,rivaroxaban,CKD-EPI 2021 NI,baseline,2.0,0.0,0.0
+EU,rivaroxaban,CKD-EPI 2021 NI,baseline,2.0,1.0,0.9488
+EU,rivaroxaban,CKD-EPI 2021 NI,baseline,2.0,2.0,83.477
+EU,rivaroxaban,CKD-EPI 2021 NI,stage-reweighted,0.0,0.0,0.0009527391249843299
+EU,rivaroxaban,CKD-EPI 2021 NI,stage-reweighted,0.0,1.0,0.008893123462438588
+EU,rivaroxaban,CKD-EPI 2021 NI,stage-reweighted,0.0,2.0,0.0
+EU,rivaroxaban,CKD-EPI 2021 NI,stage-reweighted,1.0,0.0,0.0
+EU,rivaroxaban,CKD-EPI 2021 NI,stage-reweighted,1.0,1.0,11.1083811112332
+EU,rivaroxaban,CKD-EPI 2021 NI,stage-reweighted,1.0,2.0,7.069572928886572
+EU,rivaroxaban,CKD-EPI 2021 NI,stage-reweighted,2.0,0.0,0.0
+EU,rivaroxaban,CKD-EPI 2021 NI,stage-reweighted,2.0,1.0,1.0351412719497555
+EU,rivaroxaban,CKD-EPI 2021 NI,stage-reweighted,2.0,2.0,80.77705882534305
+EU,rivaroxaban,EKFC NI,baseline,0.0,0.0,0.00030000000000000003
+EU,rivaroxaban,EKFC NI,baseline,0.0,1.0,0.002
+EU,rivaroxaban,EKFC NI,baseline,0.0,2.0,0.0
+EU,rivaroxaban,EKFC NI,baseline,1.0,0.0,9.999999999999999e-05
+EU,rivaroxaban,EKFC NI,baseline,1.0,1.0,12.3702
+EU,rivaroxaban,EKFC NI,baseline,1.0,2.0,3.2016000000000004
+EU,rivaroxaban,EKFC NI,baseline,2.0,0.0,0.0
+EU,rivaroxaban,EKFC NI,baseline,2.0,1.0,3.6371
+EU,rivaroxaban,EKFC NI,baseline,2.0,2.0,80.7887
+EU,rivaroxaban,EKFC NI,stage-reweighted,0.0,0.0,0.001429108687476495
+EU,rivaroxaban,EKFC NI,stage-reweighted,0.0,1.0,0.008416753899946422
+EU,rivaroxaban,EKFC NI,stage-reweighted,0.0,2.0,0.0
+EU,rivaroxaban,EKFC NI,stage-reweighted,1.0,0.0,0.00047636956249216497
+EU,rivaroxaban,EKFC NI,stage-reweighted,1.0,1.0,15.152344765279913
+EU,rivaroxaban,EKFC NI,stage-reweighted,1.0,2.0,3.025132905277367
+EU,rivaroxaban,EKFC NI,stage-reweighted,2.0,0.0,0.0
+EU,rivaroxaban,EKFC NI,stage-reweighted,2.0,1.0,3.597139234524226
+EU,rivaroxaban,EKFC NI,stage-reweighted,2.0,2.0,78.21506086276858
+EU,edoxaban,CKD-EPI 2021,baseline,0.0,0.0,0.00019999999999999998
+EU,edoxaban,CKD-EPI 2021,baseline,0.0,1.0,0.0021
+EU,edoxaban,CKD-EPI 2021,baseline,0.0,2.0,0.0
+EU,edoxaban,CKD-EPI 2021,baseline,1.0,0.0,0.0
+EU,edoxaban,CKD-EPI 2021,baseline,1.0,1.0,16.3381
+EU,edoxaban,CKD-EPI 2021,baseline,1.0,2.0,3.7714999999999996
+EU,edoxaban,CKD-EPI 2021,baseline,2.0,0.0,0.0
+EU,edoxaban,CKD-EPI 2021,baseline,2.0,1.0,4.3933
+EU,edoxaban,CKD-EPI 2021,baseline,2.0,2.0,75.4948
+EU,edoxaban,CKD-EPI 2021,stage-reweighted,0.0,0.0,0.0009527391249843299
+EU,edoxaban,CKD-EPI 2021,stage-reweighted,0.0,1.0,0.008893123462438588
+EU,edoxaban,CKD-EPI 2021,stage-reweighted,0.0,2.0,0.0
+EU,edoxaban,CKD-EPI 2021,stage-reweighted,1.0,0.0,0.0
+EU,edoxaban,CKD-EPI 2021,stage-reweighted,1.0,1.0,19.290422745404165
+EU,edoxaban,CKD-EPI 2021,stage-reweighted,1.0,2.0,3.3383897691405062
+EU,edoxaban,CKD-EPI 2021,stage-reweighted,2.0,0.0,0.0
+EU,edoxaban,CKD-EPI 2021,stage-reweighted,2.0,1.0,4.464155729746768
+EU,edoxaban,CKD-EPI 2021,stage-reweighted,2.0,2.0,72.89718589312115
+EU,edoxaban,EKFC,baseline,0.0,0.0,0.00019999999999999998
+EU,edoxaban,EKFC,baseline,0.0,1.0,0.0021
+EU,edoxaban,EKFC,baseline,0.0,2.0,0.0
+EU,edoxaban,EKFC,baseline,1.0,0.0,0.0007999999999999999
+EU,edoxaban,EKFC,baseline,1.0,1.0,18.9619
+EU,edoxaban,EKFC,baseline,1.0,2.0,1.1469
+EU,edoxaban,EKFC,baseline,2.0,0.0,0.0
+EU,edoxaban,EKFC,baseline,2.0,1.0,10.4036
+EU,edoxaban,EKFC,baseline,2.0,2.0,69.48450000000001
+EU,edoxaban,EKFC,stage-reweighted,0.0,0.0,0.0009527391249843299
+EU,edoxaban,EKFC,stage-reweighted,0.0,1.0,0.008893123462438588
+EU,edoxaban,EKFC,stage-reweighted,0.0,2.0,0.0
+EU,edoxaban,EKFC,stage-reweighted,1.0,0.0,0.0038109564999373197
+EU,edoxaban,EKFC,stage-reweighted,1.0,1.0,21.565573070064932
+EU,edoxaban,EKFC,stage-reweighted,1.0,2.0,1.0594284879797962
+EU,edoxaban,EKFC,stage-reweighted,2.0,0.0,0.0
+EU,edoxaban,EKFC,stage-reweighted,2.0,1.0,9.68294754113144
+EU,edoxaban,EKFC,stage-reweighted,2.0,2.0,67.67839408173647
+EU,edoxaban,CKD-EPI 2021 NI,baseline,0.0,0.0,0.00019999999999999998
+EU,edoxaban,CKD-EPI 2021 NI,baseline,0.0,1.0,0.0021
+EU,edoxaban,CKD-EPI 2021 NI,baseline,0.0,2.0,0.0
+EU,edoxaban,CKD-EPI 2021 NI,baseline,1.0,0.0,0.0
+EU,edoxaban,CKD-EPI 2021 NI,baseline,1.0,1.0,15.0619
+EU,edoxaban,CKD-EPI 2021 NI,baseline,1.0,2.0,5.0477
+EU,edoxaban,CKD-EPI 2021 NI,baseline,2.0,0.0,0.0
+EU,edoxaban,CKD-EPI 2021 NI,baseline,2.0,1.0,0.9466
+EU,edoxaban,CKD-EPI 2021 NI,baseline,2.0,2.0,78.94149999999999
+EU,edoxaban,CKD-EPI 2021 NI,stage-reweighted,0.0,0.0,0.0009527391249843299
+EU,edoxaban,CKD-EPI 2021 NI,stage-reweighted,0.0,1.0,0.008893123462438588
+EU,edoxaban,CKD-EPI 2021 NI,stage-reweighted,0.0,2.0,0.0
+EU,edoxaban,CKD-EPI 2021 NI,stage-reweighted,1.0,0.0,0.0
+EU,edoxaban,CKD-EPI 2021 NI,stage-reweighted,1.0,1.0,17.98088856365669
+EU,edoxaban,CKD-EPI 2021 NI,stage-reweighted,1.0,2.0,4.647923950887978
+EU,edoxaban,CKD-EPI 2021 NI,stage-reweighted,2.0,0.0,0.0
+EU,edoxaban,CKD-EPI 2021 NI,stage-reweighted,2.0,1.0,1.0332309942622777
+EU,edoxaban,CKD-EPI 2021 NI,stage-reweighted,2.0,2.0,76.32811062860564
+EU,edoxaban,EKFC NI,baseline,0.0,0.0,0.00030000000000000003
+EU,edoxaban,EKFC NI,baseline,0.0,1.0,0.002
+EU,edoxaban,EKFC NI,baseline,0.0,2.0,0.0
+EU,edoxaban,EKFC NI,baseline,1.0,0.0,9.999999999999999e-05
+EU,edoxaban,EKFC NI,baseline,1.0,1.0,18.3471
+EU,edoxaban,EKFC NI,baseline,1.0,2.0,1.7624
+EU,edoxaban,EKFC NI,baseline,2.0,0.0,0.0
+EU,edoxaban,EKFC NI,baseline,2.0,1.0,3.6105
+EU,edoxaban,EKFC NI,baseline,2.0,2.0,76.2776
+EU,edoxaban,EKFC NI,stage-reweighted,0.0,0.0,0.001429108687476495
+EU,edoxaban,EKFC NI,stage-reweighted,0.0,1.0,0.008416753899946422
+EU,edoxaban,EKFC NI,stage-reweighted,0.0,2.0,0.0
+EU,edoxaban,EKFC NI,stage-reweighted,1.0,0.0,0.00047636956249216497
+EU,edoxaban,EKFC NI,stage-reweighted,1.0,1.0,21.03236626917997
+EU,edoxaban,EKFC NI,stage-reweighted,1.0,2.0,1.5959698758022083
+EU,edoxaban,EKFC NI,stage-reweighted,2.0,0.0,0.0
+EU,edoxaban,EKFC NI,stage-reweighted,2.0,1.0,3.57369546221895
+EU,edoxaban,EKFC NI,stage-reweighted,2.0,2.0,73.78764616064896
+EU,dabigatran,CKD-EPI 2021,baseline,0.0,0.0,0.21359999999999998
+EU,dabigatran,CKD-EPI 2021,baseline,0.0,1.0,0.5082
+EU,dabigatran,CKD-EPI 2021,baseline,0.0,1.5,0.2973
+EU,dabigatran,CKD-EPI 2021,baseline,0.0,2.0,0.0069
+EU,dabigatran,CKD-EPI 2021,baseline,1.0,0.0,0.0412
+EU,dabigatran,CKD-EPI 2021,baseline,1.0,1.0,16.176
+EU,dabigatran,CKD-EPI 2021,baseline,1.0,1.5,0.0
+EU,dabigatran,CKD-EPI 2021,baseline,1.0,2.0,0.0
+EU,dabigatran,CKD-EPI 2021,baseline,1.5,0.0,0.18339999999999998
+EU,dabigatran,CKD-EPI 2021,baseline,1.5,1.0,0.0
+EU,dabigatran,CKD-EPI 2021,baseline,1.5,1.5,18.1598
+EU,dabigatran,CKD-EPI 2021,baseline,1.5,2.0,2.6723
+EU,dabigatran,CKD-EPI 2021,baseline,2.0,0.0,0.0034
+EU,dabigatran,CKD-EPI 2021,baseline,2.0,1.0,0.0
+EU,dabigatran,CKD-EPI 2021,baseline,2.0,1.5,3.3582
+EU,dabigatran,CKD-EPI 2021,baseline,2.0,2.0,58.3797
+EU,dabigatran,CKD-EPI 2021,stage-reweighted,0.0,0.0,1.0175253854832644
+EU,dabigatran,CKD-EPI 2021,stage-reweighted,0.0,1.0,0.7563364164487164
+EU,dabigatran,CKD-EPI 2021,stage-reweighted,0.0,1.5,0.4727127600837461
+EU,dabigatran,CKD-EPI 2021,stage-reweighted,0.0,2.0,0.0059913254743613874
+EU,dabigatran,CKD-EPI 2021,stage-reweighted,1.0,0.0,0.196264259746772
+EU,dabigatran,CKD-EPI 2021,stage-reweighted,1.0,1.0,16.053928172165083
+EU,dabigatran,CKD-EPI 2021,stage-reweighted,1.0,1.5,0.0
+EU,dabigatran,CKD-EPI 2021,stage-reweighted,1.0,2.0,0.0
+EU,dabigatran,CKD-EPI 2021,stage-reweighted,1.5,0.0,0.8736617776106306
+EU,dabigatran,CKD-EPI 2021,stage-reweighted,1.5,1.0,0.0
+EU,dabigatran,CKD-EPI 2021,stage-reweighted,1.5,1.5,18.61240281465713
+EU,dabigatran,CKD-EPI 2021,stage-reweighted,1.5,2.0,2.4206875686646705
+EU,dabigatran,CKD-EPI 2021,stage-reweighted,2.0,0.0,0.01619656512473361
+EU,dabigatran,CKD-EPI 2021,stage-reweighted,2.0,1.0,0.0
+EU,dabigatran,CKD-EPI 2021,stage-reweighted,2.0,1.5,3.4020788019815904
+EU,dabigatran,CKD-EPI 2021,stage-reweighted,2.0,2.0,56.172214152559285
+EU,dabigatran,EKFC,baseline,0.0,0.0,0.4303
+EU,dabigatran,EKFC,baseline,0.0,1.0,0.358
+EU,dabigatran,EKFC,baseline,0.0,1.5,0.2366
+EU,dabigatran,EKFC,baseline,0.0,2.0,0.0011
+EU,dabigatran,EKFC,baseline,1.0,0.0,0.2299
+EU,dabigatran,EKFC,baseline,1.0,1.0,15.9873
+EU,dabigatran,EKFC,baseline,1.0,1.5,0.0
+EU,dabigatran,EKFC,baseline,1.0,2.0,0.0
+EU,dabigatran,EKFC,baseline,1.5,0.0,0.44279999999999997
+EU,dabigatran,EKFC,baseline,1.5,1.0,0.0
+EU,dabigatran,EKFC,baseline,1.5,1.5,18.979499999999998
+EU,dabigatran,EKFC,baseline,1.5,2.0,1.5932000000000002
+EU,dabigatran,EKFC,baseline,2.0,0.0,0.009399999999999999
+EU,dabigatran,EKFC,baseline,2.0,1.0,0.0
+EU,dabigatran,EKFC,baseline,2.0,1.5,6.7179
+EU,dabigatran,EKFC,baseline,2.0,2.0,55.013999999999996
+EU,dabigatran,EKFC,stage-reweighted,0.0,0.0,1.6344398585423539
+EU,dabigatran,EKFC,stage-reweighted,0.0,1.0,0.36513543975537266
+EU,dabigatran,EKFC,stage-reweighted,0.0,1.5,0.252035450348623
+EU,dabigatran,EKFC,stage-reweighted,0.0,2.0,0.0009551388437387718
+EU,dabigatran,EKFC,stage-reweighted,1.0,0.0,0.6331484866123863
+EU,dabigatran,EKFC,stage-reweighted,1.0,1.0,15.617043945299466
+EU,dabigatran,EKFC,stage-reweighted,1.0,1.5,0.0
+EU,dabigatran,EKFC,stage-reweighted,1.0,2.0,0.0
+EU,dabigatran,EKFC,stage-reweighted,1.5,0.0,1.7565519578980653
+EU,dabigatran,EKFC,stage-reweighted,1.5,1.0,0.0
+EU,dabigatran,EKFC,stage-reweighted,1.5,1.5,18.666503840077432
+EU,dabigatran,EKFC,stage-reweighted,1.5,2.0,1.483696362956935
+EU,dabigatran,EKFC,stage-reweighted,2.0,0.0,0.039225552124779114
+EU,dabigatran,EKFC,stage-reweighted,2.0,1.0,0.0
+EU,dabigatran,EKFC,stage-reweighted,2.0,1.5,6.301514184410258
+EU,dabigatran,EKFC,stage-reweighted,2.0,2.0,53.24974978313058
+EU,dabigatran,CKD-EPI 2021 NI,baseline,0.0,0.0,0.2395
+EU,dabigatran,CKD-EPI 2021 NI,baseline,0.0,1.0,0.5178999999999999
+EU,dabigatran,CKD-EPI 2021 NI,baseline,0.0,1.5,0.2686
+EU,dabigatran,CKD-EPI 2021 NI,baseline,0.0,2.0,0.0
+EU,dabigatran,CKD-EPI 2021 NI,baseline,1.0,0.0,0.0033000000000000004
+EU,dabigatran,CKD-EPI 2021 NI,baseline,1.0,1.0,16.2139
+EU,dabigatran,CKD-EPI 2021 NI,baseline,1.0,1.5,0.0
+EU,dabigatran,CKD-EPI 2021 NI,baseline,1.0,2.0,0.0
+EU,dabigatran,CKD-EPI 2021 NI,baseline,1.5,0.0,0.0558
+EU,dabigatran,CKD-EPI 2021 NI,baseline,1.5,1.0,0.0
+EU,dabigatran,CKD-EPI 2021 NI,baseline,1.5,1.5,18.418100000000003
+EU,dabigatran,CKD-EPI 2021 NI,baseline,1.5,2.0,2.5416000000000003
+EU,dabigatran,CKD-EPI 2021 NI,baseline,2.0,0.0,0.0
+EU,dabigatran,CKD-EPI 2021 NI,baseline,2.0,1.0,0.0
+EU,dabigatran,CKD-EPI 2021 NI,baseline,2.0,1.5,0.8756999999999999
+EU,dabigatran,CKD-EPI 2021 NI,baseline,2.0,2.0,60.8656
+EU,dabigatran,CKD-EPI 2021 NI,stage-reweighted,0.0,0.0,1.0102201073308692
+EU,dabigatran,CKD-EPI 2021 NI,stage-reweighted,0.0,1.0,0.8395655090070189
+EU,dabigatran,CKD-EPI 2021 NI,stage-reweighted,0.0,1.5,0.40278027115220016
+EU,dabigatran,CKD-EPI 2021 NI,stage-reweighted,0.0,2.0,0.0
+EU,dabigatran,CKD-EPI 2021 NI,stage-reweighted,1.0,0.0,0.015720195562241444
+EU,dabigatran,CKD-EPI 2021 NI,stage-reweighted,1.0,1.0,16.23447223634961
+EU,dabigatran,CKD-EPI 2021 NI,stage-reweighted,1.0,1.5,0.0
+EU,dabigatran,CKD-EPI 2021 NI,stage-reweighted,1.0,2.0,0.0
+EU,dabigatran,CKD-EPI 2021 NI,stage-reweighted,1.5,0.0,0.2591503917712468
+EU,dabigatran,CKD-EPI 2021 NI,stage-reweighted,1.5,1.0,0.0
+EU,dabigatran,CKD-EPI 2021 NI,stage-reweighted,1.5,1.5,19.295625063154578
+EU,dabigatran,CKD-EPI 2021 NI,stage-reweighted,1.5,2.0,2.351976706006607
+EU,dabigatran,CKD-EPI 2021 NI,stage-reweighted,2.0,0.0,0.0
+EU,dabigatran,CKD-EPI 2021 NI,stage-reweighted,2.0,1.0,0.0
+EU,dabigatran,CKD-EPI 2021 NI,stage-reweighted,2.0,1.5,0.9532524837616698
+EU,dabigatran,CKD-EPI 2021 NI,stage-reweighted,2.0,2.0,58.637237035903965
+EU,dabigatran,EKFC NI,baseline,0.0,0.0,0.5237999999999999
+EU,dabigatran,EKFC NI,baseline,0.0,1.0,0.3323
+EU,dabigatran,EKFC NI,baseline,0.0,1.5,0.1699
+EU,dabigatran,EKFC NI,baseline,0.0,2.0,0.0
+EU,dabigatran,EKFC NI,baseline,1.0,0.0,0.0577
+EU,dabigatran,EKFC NI,baseline,1.0,1.0,16.159499999999998
+EU,dabigatran,EKFC NI,baseline,1.0,1.5,0.0
+EU,dabigatran,EKFC NI,baseline,1.0,2.0,0.0
+EU,dabigatran,EKFC NI,baseline,1.5,0.0,0.1813
+EU,dabigatran,EKFC NI,baseline,1.5,1.0,0.0
+EU,dabigatran,EKFC NI,baseline,1.5,1.5,19.6952
+EU,dabigatran,EKFC NI,baseline,1.5,2.0,1.139
+EU,dabigatran,EKFC NI,baseline,2.0,0.0,0.0
+EU,dabigatran,EKFC NI,baseline,2.0,1.0,0.0
+EU,dabigatran,EKFC NI,baseline,2.0,1.5,2.6734
+EU,dabigatran,EKFC NI,baseline,2.0,2.0,59.067899999999995
+EU,dabigatran,EKFC NI,stage-reweighted,0.0,0.0,1.6769962749842764
+EU,dabigatran,EKFC NI,stage-reweighted,0.0,1.0,0.3801152600577843
+EU,dabigatran,EKFC NI,stage-reweighted,0.0,1.5,0.19545435244802753
+EU,dabigatran,EKFC NI,stage-reweighted,0.0,2.0,0.0
+EU,dabigatran,EKFC NI,stage-reweighted,1.0,0.0,0.20230359736471654
+EU,dabigatran,EKFC NI,stage-reweighted,1.0,1.0,16.047888834547138
+EU,dabigatran,EKFC NI,stage-reweighted,1.0,1.5,0.0
+EU,dabigatran,EKFC NI,stage-reweighted,1.0,2.0,0.0
+EU,dabigatran,EKFC NI,stage-reweighted,1.5,0.0,0.6844751910149323
+EU,dabigatran,EKFC NI,stage-reweighted,1.5,1.0,0.0
+EU,dabigatran,EKFC NI,stage-reweighted,1.5,1.5,20.145835302201274
+EU,dabigatran,EKFC NI,stage-reweighted,1.5,2.0,1.0764416677162256
+EU,dabigatran,EKFC NI,stage-reweighted,2.0,0.0,0.0
+EU,dabigatran,EKFC NI,stage-reweighted,2.0,1.0,0.0
+EU,dabigatran,EKFC NI,stage-reweighted,2.0,1.5,2.662499517242794
+EU,dabigatran,EKFC NI,stage-reweighted,2.0,2.0,56.927990002422824
+EU,apixaban,CKD-EPI 2021,baseline,0.0,0.0,0.00019999999999999998
+EU,apixaban,CKD-EPI 2021,baseline,0.0,1.0,0.0021
+EU,apixaban,CKD-EPI 2021,baseline,0.0,2.0,0.0
+EU,apixaban,CKD-EPI 2021,baseline,1.0,0.0,0.0
+EU,apixaban,CKD-EPI 2021,baseline,1.0,1.0,3.1697
+EU,apixaban,CKD-EPI 2021,baseline,1.0,2.0,0.24359999999999998
+EU,apixaban,CKD-EPI 2021,baseline,2.0,0.0,0.0
+EU,apixaban,CKD-EPI 2021,baseline,2.0,1.0,0.18680000000000002
+EU,apixaban,CKD-EPI 2021,baseline,2.0,2.0,96.39760000000001
+EU,apixaban,CKD-EPI 2021,stage-reweighted,0.0,0.0,0.0009527391249843299
+EU,apixaban,CKD-EPI 2021,stage-reweighted,0.0,1.0,0.008893123462438588
+EU,apixaban,CKD-EPI 2021,stage-reweighted,0.0,2.0,0.0
+EU,apixaban,CKD-EPI 2021,stage-reweighted,1.0,0.0,0.0
+EU,apixaban,CKD-EPI 2021,stage-reweighted,1.0,1.0,4.702515255658453
+EU,apixaban,CKD-EPI 2021,stage-reweighted,1.0,2.0,0.34643374652532255
+EU,apixaban,CKD-EPI 2021,stage-reweighted,2.0,0.0,0.0
+EU,apixaban,CKD-EPI 2021,stage-reweighted,2.0,1.0,0.8898583427353642
+EU,apixaban,CKD-EPI 2021,stage-reweighted,2.0,2.0,94.05134679249345
+EU,apixaban,EKFC,baseline,0.0,0.0,0.00019999999999999998
+EU,apixaban,EKFC,baseline,0.0,1.0,0.0021
+EU,apixaban,EKFC,baseline,0.0,2.0,0.0
+EU,apixaban,EKFC,baseline,1.0,0.0,0.0007999999999999999
+EU,apixaban,EKFC,baseline,1.0,1.0,3.2280999999999995
+EU,apixaban,EKFC,baseline,1.0,2.0,0.18439999999999998
+EU,apixaban,EKFC,baseline,2.0,0.0,0.0
+EU,apixaban,EKFC,baseline,2.0,1.0,0.4875
+EU,apixaban,EKFC,baseline,2.0,2.0,96.09689999999999
+EU,apixaban,EKFC,stage-reweighted,0.0,0.0,0.0009527391249843299
+EU,apixaban,EKFC,stage-reweighted,0.0,1.0,0.008893123462438588
+EU,apixaban,EKFC,stage-reweighted,0.0,2.0,0.0
+EU,apixaban,EKFC,stage-reweighted,1.0,0.0,0.0038109564999373197
+EU,apixaban,EKFC,stage-reweighted,1.0,1.0,4.853732209815667
+EU,apixaban,EKFC,stage-reweighted,1.0,2.0,0.1914058358681705
+EU,apixaban,EKFC,stage-reweighted,2.0,0.0,0.0
+EU,apixaban,EKFC,stage-reweighted,2.0,1.0,1.835842457894472
+EU,apixaban,EKFC,stage-reweighted,2.0,2.0,93.10536267733434
+EU,apixaban,CKD-EPI 2021 NI,baseline,0.0,0.0,0.00019999999999999998
+EU,apixaban,CKD-EPI 2021 NI,baseline,0.0,1.0,0.0021
+EU,apixaban,CKD-EPI 2021 NI,baseline,0.0,2.0,0.0
+EU,apixaban,CKD-EPI 2021 NI,baseline,1.0,0.0,0.0
+EU,apixaban,CKD-EPI 2021 NI,baseline,1.0,1.0,3.1656999999999997
+EU,apixaban,CKD-EPI 2021 NI,baseline,1.0,2.0,0.2476
+EU,apixaban,CKD-EPI 2021 NI,baseline,2.0,0.0,0.0
+EU,apixaban,CKD-EPI 2021 NI,baseline,2.0,1.0,0.0541
+EU,apixaban,CKD-EPI 2021 NI,baseline,2.0,2.0,96.5303
+EU,apixaban,CKD-EPI 2021 NI,stage-reweighted,0.0,0.0,0.0009527391249843299
+EU,apixaban,CKD-EPI 2021 NI,stage-reweighted,0.0,1.0,0.008893123462438588
+EU,apixaban,CKD-EPI 2021 NI,stage-reweighted,0.0,2.0,0.0
+EU,apixaban,CKD-EPI 2021 NI,stage-reweighted,1.0,0.0,0.0
+EU,apixaban,CKD-EPI 2021 NI,stage-reweighted,1.0,1.0,4.674575374359591
+EU,apixaban,CKD-EPI 2021 NI,stage-reweighted,1.0,2.0,0.37437362782418415
+EU,apixaban,CKD-EPI 2021 NI,stage-reweighted,2.0,0.0,0.0
+EU,apixaban,CKD-EPI 2021 NI,stage-reweighted,2.0,1.0,0.25586487105843314
+EU,apixaban,CKD-EPI 2021 NI,stage-reweighted,2.0,2.0,94.68534026417036
+EU,apixaban,EKFC NI,baseline,0.0,0.0,0.00030000000000000003
+EU,apixaban,EKFC NI,baseline,0.0,1.0,0.002
+EU,apixaban,EKFC NI,baseline,0.0,2.0,0.0
+EU,apixaban,EKFC NI,baseline,1.0,0.0,9.999999999999999e-05
+EU,apixaban,EKFC NI,baseline,1.0,1.0,3.2605000000000004
+EU,apixaban,EKFC NI,baseline,1.0,2.0,0.1527
+EU,apixaban,EKFC NI,baseline,2.0,0.0,0.0
+EU,apixaban,EKFC NI,baseline,2.0,1.0,0.1817
+EU,apixaban,EKFC NI,baseline,2.0,2.0,96.4027
+EU,apixaban,EKFC NI,stage-reweighted,0.0,0.0,0.001429108687476495
+EU,apixaban,EKFC NI,stage-reweighted,0.0,1.0,0.008416753899946422
+EU,apixaban,EKFC NI,stage-reweighted,0.0,2.0,0.0
+EU,apixaban,EKFC NI,stage-reweighted,1.0,0.0,0.00047636956249216497
+EU,apixaban,EKFC NI,stage-reweighted,1.0,1.0,4.8722079789257435
+EU,apixaban,EKFC NI,stage-reweighted,1.0,2.0,0.17626465369553881
+EU,apixaban,EKFC NI,stage-reweighted,2.0,0.0,0.0
+EU,apixaban,EKFC NI,stage-reweighted,2.0,1.0,0.6845296070150727
+EU,apixaban,EKFC NI,stage-reweighted,2.0,2.0,94.25667552821373
+US,rivaroxaban,CKD-EPI 2021,baseline,1.0,1.0,8.5858
+US,rivaroxaban,CKD-EPI 2021,baseline,1.0,2.0,6.9884
+US,rivaroxaban,CKD-EPI 2021,baseline,2.0,1.0,4.3934
+US,rivaroxaban,CKD-EPI 2021,baseline,2.0,2.0,80.03240000000001
+US,rivaroxaban,CKD-EPI 2021,stage-reweighted,1.0,1.0,11.842822387179677
+US,rivaroxaban,CKD-EPI 2021,stage-reweighted,1.0,2.0,6.344977515527517
+US,rivaroxaban,CKD-EPI 2021,stage-reweighted,2.0,1.0,4.464242560550743
+US,rivaroxaban,CKD-EPI 2021,stage-reweighted,2.0,2.0,77.34795753674206
+US,rivaroxaban,EKFC,baseline,1.0,1.0,12.101199999999999
+US,rivaroxaban,EKFC,baseline,1.0,2.0,3.473
+US,rivaroxaban,EKFC,baseline,2.0,1.0,10.4038
+US,rivaroxaban,EKFC,baseline,2.0,2.0,74.022
+US,rivaroxaban,EKFC,stage-reweighted,1.0,1.0,14.895272470160842
+US,rivaroxaban,EKFC,stage-reweighted,1.0,2.0,3.292527432546355
+US,rivaroxaban,EKFC,stage-reweighted,2.0,1.0,9.683121202739395
+US,rivaroxaban,EKFC,stage-reweighted,2.0,2.0,72.1290788945534
+US,rivaroxaban,CKD-EPI 2021 NI,baseline,1.0,1.0,7.9824
+US,rivaroxaban,CKD-EPI 2021 NI,baseline,1.0,2.0,7.5918
+US,rivaroxaban,CKD-EPI 2021 NI,baseline,2.0,1.0,0.9488
+US,rivaroxaban,CKD-EPI 2021 NI,baseline,2.0,2.0,83.477
+US,rivaroxaban,CKD-EPI 2021 NI,stage-reweighted,1.0,1.0,11.118226973820624
+US,rivaroxaban,CKD-EPI 2021 NI,stage-reweighted,1.0,2.0,7.069572928886572
+US,rivaroxaban,CKD-EPI 2021 NI,stage-reweighted,2.0,1.0,1.0351412719497555
+US,rivaroxaban,CKD-EPI 2021 NI,stage-reweighted,2.0,2.0,80.77705882534305
+US,rivaroxaban,EKFC NI,baseline,1.0,1.0,12.3726
+US,rivaroxaban,EKFC NI,baseline,1.0,2.0,3.2016000000000004
+US,rivaroxaban,EKFC NI,baseline,2.0,1.0,3.6371
+US,rivaroxaban,EKFC NI,baseline,2.0,2.0,80.7887
+US,rivaroxaban,EKFC NI,stage-reweighted,1.0,1.0,15.162666997429827
+US,rivaroxaban,EKFC NI,stage-reweighted,1.0,2.0,3.025132905277367
+US,rivaroxaban,EKFC NI,stage-reweighted,2.0,1.0,3.597139234524226
+US,rivaroxaban,EKFC NI,stage-reweighted,2.0,2.0,78.21506086276858
+US,edoxaban,CKD-EPI 2021,baseline,0.0,0.0,0.00019999999999999998
+US,edoxaban,CKD-EPI 2021,baseline,0.0,1.0,0.0021
+US,edoxaban,CKD-EPI 2021,baseline,0.0,2.0,0.0
+US,edoxaban,CKD-EPI 2021,baseline,0.0,3.0,0.0
+US,edoxaban,CKD-EPI 2021,baseline,1.0,0.0,0.0
+US,edoxaban,CKD-EPI 2021,baseline,1.0,1.0,8.583499999999999
+US,edoxaban,CKD-EPI 2021,baseline,1.0,2.0,6.9876
+US,edoxaban,CKD-EPI 2021,baseline,1.0,3.0,0.0007999999999999999
+US,edoxaban,CKD-EPI 2021,baseline,2.0,0.0,0.0
+US,edoxaban,CKD-EPI 2021,baseline,2.0,1.0,4.3908000000000005
+US,edoxaban,CKD-EPI 2021,baseline,2.0,2.0,52.92679999999999
+US,edoxaban,CKD-EPI 2021,baseline,2.0,3.0,2.8722000000000003
+US,edoxaban,CKD-EPI 2021,baseline,3.0,0.0,0.0
+US,edoxaban,CKD-EPI 2021,baseline,3.0,1.0,0.0026
+US,edoxaban,CKD-EPI 2021,baseline,3.0,2.0,11.0296
+US,edoxaban,CKD-EPI 2021,baseline,3.0,3.0,13.2038
+US,edoxaban,CKD-EPI 2021,stage-reweighted,0.0,0.0,0.0009527391249843299
+US,edoxaban,CKD-EPI 2021,stage-reweighted,0.0,1.0,0.008893123462438588
+US,edoxaban,CKD-EPI 2021,stage-reweighted,0.0,2.0,0.0
+US,edoxaban,CKD-EPI 2021,stage-reweighted,0.0,3.0,0.0
+US,edoxaban,CKD-EPI 2021,stage-reweighted,1.0,0.0,0.0
+US,edoxaban,CKD-EPI 2021,stage-reweighted,1.0,1.0,11.832976524592254
+US,edoxaban,CKD-EPI 2021,stage-reweighted,1.0,2.0,6.344247836550498
+US,edoxaban,CKD-EPI 2021,stage-reweighted,1.0,3.0,0.000729678977018689
+US,edoxaban,CKD-EPI 2021,stage-reweighted,2.0,0.0,0.0
+US,edoxaban,CKD-EPI 2021,stage-reweighted,2.0,1.0,4.461830349178959
+US,edoxaban,CKD-EPI 2021,stage-reweighted,2.0,2.0,51.518122356035875
+US,edoxaban,CKD-EPI 2021,stage-reweighted,2.0,3.0,2.622992915216826
+US,edoxaban,CKD-EPI 2021,stage-reweighted,3.0,0.0,0.0
+US,edoxaban,CKD-EPI 2021,stage-reweighted,3.0,1.0,0.00241221137178485
+US,edoxaban,CKD-EPI 2021,stage-reweighted,3.0,2.0,11.158516610313326
+US,edoxaban,CKD-EPI 2021,stage-reweighted,3.0,3.0,12.048325655176027
+US,edoxaban,EKFC,baseline,0.0,0.0,0.00019999999999999998
+US,edoxaban,EKFC,baseline,0.0,1.0,0.0021
+US,edoxaban,EKFC,baseline,0.0,2.0,0.0
+US,edoxaban,EKFC,baseline,0.0,3.0,0.0
+US,edoxaban,EKFC,baseline,1.0,0.0,0.0007999999999999999
+US,edoxaban,EKFC,baseline,1.0,1.0,12.0981
+US,edoxaban,EKFC,baseline,1.0,2.0,3.473
+US,edoxaban,EKFC,baseline,1.0,3.0,0.0
+US,edoxaban,EKFC,baseline,2.0,0.0,0.0
+US,edoxaban,EKFC,baseline,2.0,1.0,10.3931
+US,edoxaban,EKFC,baseline,2.0,2.0,49.6113
+US,edoxaban,EKFC,baseline,2.0,3.0,0.1854
+US,edoxaban,EKFC,baseline,3.0,0.0,0.0
+US,edoxaban,EKFC,baseline,3.0,1.0,0.0107
+US,edoxaban,EKFC,baseline,3.0,2.0,20.8062
+US,edoxaban,EKFC,baseline,3.0,3.0,3.4191
+US,edoxaban,EKFC,stage-reweighted,0.0,0.0,0.0009527391249843299
+US,edoxaban,EKFC,stage-reweighted,0.0,1.0,0.008893123462438588
+US,edoxaban,EKFC,stage-reweighted,0.0,2.0,0.0
+US,edoxaban,EKFC,stage-reweighted,0.0,3.0,0.0
+US,edoxaban,EKFC,stage-reweighted,1.0,0.0,0.0038109564999373197
+US,edoxaban,EKFC,stage-reweighted,1.0,1.0,14.881615651073481
+US,edoxaban,EKFC,stage-reweighted,1.0,2.0,3.292527432546355
+US,edoxaban,EKFC,stage-reweighted,1.0,3.0,0.0
+US,edoxaban,EKFC,stage-reweighted,2.0,0.0,0.0
+US,edoxaban,EKFC,stage-reweighted,2.0,1.0,9.673675696245533
+US,edoxaban,EKFC,stage-reweighted,2.0,2.0,48.76016682126204
+US,edoxaban,EKFC,stage-reweighted,2.0,3.0,0.1691031029240812
+US,edoxaban,EKFC,stage-reweighted,3.0,0.0,0.0
+US,edoxaban,EKFC,stage-reweighted,3.0,1.0,0.00944550649386126
+US,edoxaban,EKFC,stage-reweighted,3.0,2.0,20.081252232461527
+US,edoxaban,EKFC,stage-reweighted,3.0,3.0,3.1185567379057497
+US,edoxaban,CKD-EPI 2021 NI,baseline,0.0,0.0,0.00019999999999999998
+US,edoxaban,CKD-EPI 2021 NI,baseline,0.0,1.0,0.0021
+US,edoxaban,CKD-EPI 2021 NI,baseline,0.0,2.0,0.0
+US,edoxaban,CKD-EPI 2021 NI,baseline,0.0,3.0,0.0
+US,edoxaban,CKD-EPI 2021 NI,baseline,1.0,0.0,0.0
+US,edoxaban,CKD-EPI 2021 NI,baseline,1.0,1.0,7.980099999999999
+US,edoxaban,CKD-EPI 2021 NI,baseline,1.0,2.0,7.5918
+US,edoxaban,CKD-EPI 2021 NI,baseline,1.0,3.0,0.0
+US,edoxaban,CKD-EPI 2021 NI,baseline,2.0,0.0,0.0
+US,edoxaban,CKD-EPI 2021 NI,baseline,2.0,1.0,0.9488
+US,edoxaban,CKD-EPI 2021 NI,baseline,2.0,2.0,50.7869
+US,edoxaban,CKD-EPI 2021 NI,baseline,2.0,3.0,8.4541
+US,edoxaban,CKD-EPI 2021 NI,baseline,3.0,0.0,0.0
+US,edoxaban,CKD-EPI 2021 NI,baseline,3.0,1.0,0.0
+US,edoxaban,CKD-EPI 2021 NI,baseline,3.0,2.0,1.8422999999999998
+US,edoxaban,CKD-EPI 2021 NI,baseline,3.0,3.0,22.3937
+US,edoxaban,CKD-EPI 2021 NI,stage-reweighted,0.0,0.0,0.0009527391249843299
+US,edoxaban,CKD-EPI 2021 NI,stage-reweighted,0.0,1.0,0.008893123462438588
+US,edoxaban,CKD-EPI 2021 NI,stage-reweighted,0.0,2.0,0.0
+US,edoxaban,CKD-EPI 2021 NI,stage-reweighted,0.0,3.0,0.0
+US,edoxaban,CKD-EPI 2021 NI,stage-reweighted,1.0,0.0,0.0
+US,edoxaban,CKD-EPI 2021 NI,stage-reweighted,1.0,1.0,11.1083811112332
+US,edoxaban,CKD-EPI 2021 NI,stage-reweighted,1.0,2.0,7.069572928886572
+US,edoxaban,CKD-EPI 2021 NI,stage-reweighted,1.0,3.0,0.0
+US,edoxaban,CKD-EPI 2021 NI,stage-reweighted,2.0,0.0,0.0
+US,edoxaban,CKD-EPI 2021 NI,stage-reweighted,2.0,1.0,1.0351412719497555
+US,edoxaban,CKD-EPI 2021 NI,stage-reweighted,2.0,2.0,49.13014815203317
+US,edoxaban,CKD-EPI 2021 NI,stage-reweighted,2.0,3.0,8.437656196448732
+US,edoxaban,CKD-EPI 2021 NI,stage-reweighted,3.0,0.0,0.0
+US,edoxaban,CKD-EPI 2021 NI,stage-reweighted,3.0,1.0,0.0
+US,edoxaban,CKD-EPI 2021 NI,stage-reweighted,3.0,2.0,1.8354665299489106
+US,edoxaban,CKD-EPI 2021 NI,stage-reweighted,3.0,3.0,21.373787946912227
+US,edoxaban,EKFC NI,baseline,0.0,0.0,0.00030000000000000003
+US,edoxaban,EKFC NI,baseline,0.0,1.0,0.002
+US,edoxaban,EKFC NI,baseline,0.0,2.0,0.0
+US,edoxaban,EKFC NI,baseline,0.0,3.0,0.0
+US,edoxaban,EKFC NI,baseline,1.0,0.0,9.999999999999999e-05
+US,edoxaban,EKFC NI,baseline,1.0,1.0,12.3702
+US,edoxaban,EKFC NI,baseline,1.0,2.0,3.2016000000000004
+US,edoxaban,EKFC NI,baseline,1.0,3.0,0.0
+US,edoxaban,EKFC NI,baseline,2.0,0.0,0.0
+US,edoxaban,EKFC NI,baseline,2.0,1.0,3.6371
+US,edoxaban,EKFC NI,baseline,2.0,2.0,56.23479999999999
+US,edoxaban,EKFC NI,baseline,2.0,3.0,0.3179
+US,edoxaban,EKFC NI,baseline,3.0,0.0,0.0
+US,edoxaban,EKFC NI,baseline,3.0,1.0,0.0
+US,edoxaban,EKFC NI,baseline,3.0,2.0,9.6549
+US,edoxaban,EKFC NI,baseline,3.0,3.0,14.5811
+US,edoxaban,EKFC NI,stage-reweighted,0.0,0.0,0.001429108687476495
+US,edoxaban,EKFC NI,stage-reweighted,0.0,1.0,0.008416753899946422
+US,edoxaban,EKFC NI,stage-reweighted,0.0,2.0,0.0
+US,edoxaban,EKFC NI,stage-reweighted,0.0,3.0,0.0
+US,edoxaban,EKFC NI,stage-reweighted,1.0,0.0,0.00047636956249216497
+US,edoxaban,EKFC NI,stage-reweighted,1.0,1.0,15.152344765279913
+US,edoxaban,EKFC NI,stage-reweighted,1.0,2.0,3.025132905277367
+US,edoxaban,EKFC NI,stage-reweighted,1.0,3.0,0.0
+US,edoxaban,EKFC NI,stage-reweighted,2.0,0.0,0.0
+US,edoxaban,EKFC NI,stage-reweighted,2.0,1.0,3.597139234524226
+US,edoxaban,EKFC NI,stage-reweighted,2.0,2.0,54.70376117352189
+US,edoxaban,EKFC NI,stage-reweighted,2.0,3.0,0.3020452123855545
+US,edoxaban,EKFC NI,stage-reweighted,3.0,0.0,0.0
+US,edoxaban,EKFC NI,stage-reweighted,3.0,1.0,0.0
+US,edoxaban,EKFC NI,stage-reweighted,3.0,2.0,9.465007643615793
+US,edoxaban,EKFC NI,stage-reweighted,3.0,3.0,13.744246833245342
+US,dabigatran,CKD-EPI 2021,baseline,0.0,0.0,0.00019999999999999998
+US,dabigatran,CKD-EPI 2021,baseline,0.0,1.0,0.0014
+US,dabigatran,CKD-EPI 2021,baseline,0.0,2.0,0.0007
+US,dabigatran,CKD-EPI 2021,baseline,1.0,0.0,0.0
+US,dabigatran,CKD-EPI 2021,baseline,1.0,1.0,0.212
+US,dabigatran,CKD-EPI 2021,baseline,1.0,2.0,0.8116999999999999
+US,dabigatran,CKD-EPI 2021,baseline,2.0,0.0,0.0
+US,dabigatran,CKD-EPI 2021,baseline,2.0,1.0,0.22799999999999998
+US,dabigatran,CKD-EPI 2021,baseline,2.0,2.0,98.746
+US,dabigatran,CKD-EPI 2021,stage-reweighted,0.0,0.0,0.0009527391249843299
+US,dabigatran,CKD-EPI 2021,stage-reweighted,0.0,1.0,0.00666917387489031
+US,dabigatran,CKD-EPI 2021,stage-reweighted,0.0,2.0,0.0022239495875482776
+US,dabigatran,CKD-EPI 2021,stage-reweighted,1.0,0.0,0.0
+US,dabigatran,CKD-EPI 2021,stage-reweighted,1.0,1.0,1.0099034724833897
+US,dabigatran,CKD-EPI 2021,stage-reweighted,1.0,2.0,1.2328165524192756
+US,dabigatran,CKD-EPI 2021,stage-reweighted,2.0,0.0,0.0
+US,dabigatran,CKD-EPI 2021,stage-reweighted,2.0,1.0,1.086122602482136
+US,dabigatran,CKD-EPI 2021,stage-reweighted,2.0,2.0,96.66131151002779
+US,dabigatran,EKFC,baseline,0.0,0.0,0.00019999999999999998
+US,dabigatran,EKFC,baseline,0.0,1.0,0.0021
+US,dabigatran,EKFC,baseline,0.0,2.0,0.0
+US,dabigatran,EKFC,baseline,1.0,0.0,0.0007999999999999999
+US,dabigatran,EKFC,baseline,1.0,1.0,0.42719999999999997
+US,dabigatran,EKFC,baseline,1.0,2.0,0.5957
+US,dabigatran,EKFC,baseline,2.0,0.0,0.0
+US,dabigatran,EKFC,baseline,2.0,1.0,0.6820999999999999
+US,dabigatran,EKFC,baseline,2.0,2.0,98.2919
+US,dabigatran,EKFC,stage-reweighted,0.0,0.0,0.0009527391249843299
+US,dabigatran,EKFC,stage-reweighted,0.0,1.0,0.008893123462438588
+US,dabigatran,EKFC,stage-reweighted,0.0,2.0,0.0
+US,dabigatran,EKFC,stage-reweighted,1.0,0.0,0.0038109564999373197
+US,dabigatran,EKFC,stage-reweighted,1.0,1.0,1.6207830394549938
+US,dabigatran,EKFC,stage-reweighted,1.0,2.0,0.6181260289477344
+US,dabigatran,EKFC,stage-reweighted,2.0,0.0,0.0
+US,dabigatran,EKFC,stage-reweighted,2.0,1.0,2.428925996635231
+US,dabigatran,EKFC,stage-reweighted,2.0,2.0,95.3185081158747
+US,dabigatran,CKD-EPI 2021 NI,baseline,0.0,0.0,0.00019999999999999998
+US,dabigatran,CKD-EPI 2021 NI,baseline,0.0,1.0,0.0021
+US,dabigatran,CKD-EPI 2021 NI,baseline,0.0,2.0,0.0
+US,dabigatran,CKD-EPI 2021 NI,baseline,1.0,0.0,0.0
+US,dabigatran,CKD-EPI 2021 NI,baseline,1.0,1.0,0.2372
+US,dabigatran,CKD-EPI 2021 NI,baseline,1.0,2.0,0.7865000000000001
+US,dabigatran,CKD-EPI 2021 NI,baseline,2.0,0.0,0.0
+US,dabigatran,CKD-EPI 2021 NI,baseline,2.0,1.0,0.05910000000000001
+US,dabigatran,CKD-EPI 2021 NI,baseline,2.0,2.0,98.91489999999999
+US,dabigatran,CKD-EPI 2021 NI,stage-reweighted,0.0,0.0,0.0009527391249843299
+US,dabigatran,CKD-EPI 2021 NI,stage-reweighted,0.0,1.0,0.008893123462438588
+US,dabigatran,CKD-EPI 2021 NI,stage-reweighted,0.0,2.0,0.0
+US,dabigatran,CKD-EPI 2021 NI,stage-reweighted,1.0,0.0,0.0
+US,dabigatran,CKD-EPI 2021 NI,stage-reweighted,1.0,1.0,1.0003742447434463
+US,dabigatran,CKD-EPI 2021 NI,stage-reweighted,1.0,2.0,1.242345780159219
+US,dabigatran,CKD-EPI 2021 NI,stage-reweighted,2.0,0.0,0.0
+US,dabigatran,CKD-EPI 2021 NI,stage-reweighted,2.0,1.0,0.2748705873334882
+US,dabigatran,CKD-EPI 2021 NI,stage-reweighted,2.0,2.0,97.47256352517643
+US,dabigatran,EKFC NI,baseline,0.0,0.0,0.00030000000000000003
+US,dabigatran,EKFC NI,baseline,0.0,1.0,0.002
+US,dabigatran,EKFC NI,baseline,0.0,2.0,0.0
+US,dabigatran,EKFC NI,baseline,1.0,0.0,9.999999999999999e-05
+US,dabigatran,EKFC NI,baseline,1.0,1.0,0.5214
+US,dabigatran,EKFC NI,baseline,1.0,2.0,0.5022000000000001
+US,dabigatran,EKFC NI,baseline,2.0,0.0,0.0
+US,dabigatran,EKFC NI,baseline,2.0,1.0,0.23900000000000002
+US,dabigatran,EKFC NI,baseline,2.0,2.0,98.735
+US,dabigatran,EKFC NI,stage-reweighted,0.0,0.0,0.001429108687476495
+US,dabigatran,EKFC NI,stage-reweighted,0.0,1.0,0.008416753899946422
+US,dabigatran,EKFC NI,stage-reweighted,0.0,2.0,0.0
+US,dabigatran,EKFC NI,stage-reweighted,1.0,0.0,0.00047636956249216497
+US,dabigatran,EKFC NI,stage-reweighted,1.0,1.0,1.6666740428343616
+US,dabigatran,EKFC NI,stage-reweighted,1.0,2.0,0.5755696125058117
+US,dabigatran,EKFC NI,stage-reweighted,2.0,0.0,0.0
+US,dabigatran,EKFC NI,stage-reweighted,2.0,1.0,0.8867787883796487
+US,dabigatran,EKFC NI,stage-reweighted,2.0,2.0,96.86065532413026
+US,apixaban,CKD-EPI 2021,baseline,1.0,1.0,3.0931
+US,apixaban,CKD-EPI 2021,baseline,1.0,2.0,0.0
+US,apixaban,CKD-EPI 2021,baseline,2.0,1.0,0.0
+US,apixaban,CKD-EPI 2021,baseline,2.0,2.0,96.9069
+US,apixaban,CKD-EPI 2021,stage-reweighted,1.0,1.0,4.336505533439556
+US,apixaban,CKD-EPI 2021,stage-reweighted,1.0,2.0,0.0
+US,apixaban,CKD-EPI 2021,stage-reweighted,2.0,1.0,0.0
+US,apixaban,CKD-EPI 2021,stage-reweighted,2.0,2.0,95.66349446656045
+US,apixaban,EKFC,baseline,1.0,1.0,3.0931
+US,apixaban,EKFC,baseline,1.0,2.0,0.0
+US,apixaban,EKFC,baseline,2.0,1.0,0.0
+US,apixaban,EKFC,baseline,2.0,2.0,96.9069
+US,apixaban,EKFC,stage-reweighted,1.0,1.0,4.336505533439556
+US,apixaban,EKFC,stage-reweighted,1.0,2.0,0.0
+US,apixaban,EKFC,stage-reweighted,2.0,1.0,0.0
+US,apixaban,EKFC,stage-reweighted,2.0,2.0,95.66349446656045
+US,apixaban,CKD-EPI 2021 NI,baseline,1.0,1.0,3.0931
+US,apixaban,CKD-EPI 2021 NI,baseline,1.0,2.0,0.0
+US,apixaban,CKD-EPI 2021 NI,baseline,2.0,1.0,0.0
+US,apixaban,CKD-EPI 2021 NI,baseline,2.0,2.0,96.9069
+US,apixaban,CKD-EPI 2021 NI,stage-reweighted,1.0,1.0,4.336505533439556
+US,apixaban,CKD-EPI 2021 NI,stage-reweighted,1.0,2.0,0.0
+US,apixaban,CKD-EPI 2021 NI,stage-reweighted,2.0,1.0,0.0
+US,apixaban,CKD-EPI 2021 NI,stage-reweighted,2.0,2.0,95.66349446656045
+US,apixaban,EKFC NI,baseline,1.0,1.0,3.0931
+US,apixaban,EKFC NI,baseline,1.0,2.0,0.0
+US,apixaban,EKFC NI,baseline,2.0,1.0,0.0
+US,apixaban,EKFC NI,baseline,2.0,2.0,96.9069
+US,apixaban,EKFC NI,stage-reweighted,1.0,1.0,4.336505533439556
+US,apixaban,EKFC NI,stage-reweighted,1.0,2.0,0.0
+US,apixaban,EKFC NI,stage-reweighted,2.0,1.0,0.0
+US,apixaban,EKFC NI,stage-reweighted,2.0,2.0,95.66349446656045
